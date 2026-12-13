@@ -362,7 +362,8 @@ DIVIDE ( [Cancelled Orders], [Total Orders] )
 
 The report is built on a **star-schema style** model: one central fact table connected to descriptive dimension tables. This keeps the model fast and the DAX simple.
 
-![Uploading Screenshot 2026-12-14 004350.png…]()
+<img width="1732" height="437" alt="Screenshot 2026-12-14 004350" src="https://github.com/user-attachments/assets/bad49ac1-792f-43d0-8611-09807cf6f96f" />
+
 
 
 ```
