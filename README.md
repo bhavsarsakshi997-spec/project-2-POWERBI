@@ -325,6 +325,7 @@ A horizontal bar chart ranking brands by revenue. Order from highest to lowest i
 | **Inventory (Units)** | Units in stock, grouped by size | Size-wise Inventory |
 | **Order Share %** | Orders of a segment divided by total orders | Donut charts |
 
+
 ### Example DAX (reference)
 
 > ⚠️ The measures below are **reference examples**. Column and table names must be adjusted to match the actual data model in the `.pbix` file.
@@ -360,6 +361,9 @@ DIVIDE ( [Cancelled Orders], [Total Orders] )
 ## 10. 🗂️ Data Model
 
 The report is built on a **star-schema style** model: one central fact table connected to descriptive dimension tables. This keeps the model fast and the DAX simple.
+
+![Uploading Screenshot 2026-12-14 004350.png…]()
+
 
 ```
               ┌────────────┐
@@ -510,10 +514,9 @@ A scroll bar is present on the bar charts. Scroll down to see all brands, or che
 
 <div align="center">
 
-### **Your Name**
+### **Bhavsar Sakshi**
 *Data Analyst | Power BI | SQL | Excel*
 
-📧 **Email:** your.email@example.com
 💻 **GitHub:** [github.com/your-username](https://github.com/bhavsarsakshi997)
 
 <br>
