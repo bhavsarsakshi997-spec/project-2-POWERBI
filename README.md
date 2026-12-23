@@ -100,7 +100,8 @@ The business needs a single place to monitor sales performance, product mix and 
 
 ### 📊 Sales Overview
 <div align="center">
-<img width="1247" height="758" alt="Screenshot 2026-12-14 000050" src="https://github.com/user-attachments/assets/9e7c7a6a-2d35-445c-9106-402b60ffeb41" />
+<img width="1267" height="712" alt="image" src="https://github.com/user-attachments/assets/973ceef1-a24b-4617-a582-56ab0608d0e6" />
+
 
 </div>
 
